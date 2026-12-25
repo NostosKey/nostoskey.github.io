@@ -1,0 +1,29 @@
+.neu.neu-dark{
+ --neu-surface:#1a222b;
+ --neu-distance:12px;
+ --neu-blur:24px;
+ --neu-shade:0.1;
+ --neu-face:0.03;
+ --neu-light-angle:315deg;
+ --neu-radius:16px;
+ --neu-alpha:0.55;
+ --neu-glint:0.25;
+ --paper:var(--neu-surface);--ink:#f5f5f7;--sub:#bcbcc2;--rule:#414d59;--ok:#61d990;--blue:#79baff;--warn:#ffc266;--bad:#ff817a;--ring:#92caff;
+ --dx:calc(-1 * sin(var(--neu-light-angle)) * var(--neu-distance));
+ --dy:calc(cos(var(--neu-light-angle)) * var(--neu-distance));
+ --lo:oklch(from var(--paper) calc(l - var(--neu-shade) * clamp(1,1.9 - 1.5 * l,1.6)) c h / var(--neu-alpha));
+ --hi:oklch(from var(--paper) calc(l + var(--neu-shade) * clamp(1,1.9 - 1.5 * l,1.6)) c h / var(--neu-alpha));
+ --edge:inset calc(-1px * sin(var(--neu-light-angle))) calc(1px * cos(var(--neu-light-angle))) 0 rgb(255 255 255 / calc(.3 * var(--neu-glint)));
+ --convex:linear-gradient(calc(var(--neu-light-angle) + 180deg),oklch(from var(--paper) calc(l + var(--neu-face)) c h),oklch(from var(--paper) calc(l - var(--neu-face)) c h));
+ --raise:var(--edge),var(--dx) var(--dy) var(--neu-blur) var(--lo),calc(-1 * var(--dx)) calc(-1 * var(--dy)) var(--neu-blur) var(--hi);
+ --key:var(--edge),calc(var(--dx) / 2) calc(var(--dy) / 2) calc(var(--neu-blur) / 2) var(--lo),calc(var(--dx) / -2) calc(var(--dy) / -2) calc(var(--neu-blur) / 2) var(--hi);
+ --well:inset calc(var(--dx) / 2) calc(var(--dy) / 2) calc(var(--neu-blur) / 2) var(--lo),inset calc(var(--dx) / -2) calc(var(--dy) / -2) calc(var(--neu-blur) / 2) var(--hi);
+ --focus:var(--ring);color-scheme:dark;background:var(--paper);color:var(--ink)
+}
+.neu.neu-dark :is(.raised,.key,.well,.neu-convex,.neu-concave){background-color:var(--paper);border-radius:var(--neu-radius)}
+.neu.neu-dark .raised{box-shadow:var(--raise)}
+.neu.neu-dark .key{box-shadow:var(--key)}
+.neu.neu-dark .neu-convex{background-image:var(--convex)}
+.neu.neu-dark .neu-concave{background-image:linear-gradient(var(--neu-light-angle),oklch(from var(--paper) calc(l + var(--neu-face)) c h),oklch(from var(--paper) calc(l - var(--neu-face)) c h))}
+.neu.neu-dark :is(.well,.key:active,.key[aria-pressed=true],.raised:is(button,a):active){box-shadow:var(--well);background-image:none}
+.neu.neu-dark :focus-visible{outline:3px solid var(--ring);outline-offset:3px}

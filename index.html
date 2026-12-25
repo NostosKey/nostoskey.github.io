@@ -1,10 +1,99 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A field guide to safer sign-ins · NostosKey</title><meta name="description" content="Free practical guides to password managers, passkeys and account recovery. Learn at your own pace or run a community workshop."><link rel="canonical" href="https://nostoskey.org/"><link rel="icon" href="/compass.svg"><link rel="stylesheet" href="/style.css"></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="wrap"><a class="brand" href="/"><img src="/compass.svg" alt="" width="39" height="39">NostosKey</a>
-<nav aria-label="Main"><a href="/#learn">Guides</a><a href="/workshop/">Workshop</a><a href="/#mission">Mission</a><a href="/contribute/">Contribute</a></nav></header>
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A field guide to safer sign-ins · NostosKey</title>
+<meta name="description" content="Free practical guides to password managers, passkeys and account recovery. Learn at your own pace or run a community workshop.">
+<link rel="canonical" href="https://nostoskey.org/">
+<link rel="icon" href="/compass.svg">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#e6ebf0">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1a222b">
+<link rel="stylesheet" href="/assets/neu.css">
+<link rel="stylesheet" href="/assets/neu-dark.css" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="neu neu-dark">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a class="brand" href="/"><img src="/compass.svg" alt="" width="42" height="42">NostosKey</a>
+  <nav class="well" aria-label="Main">
+    <a href="/#learn">Guides</a>
+    <a href="/workshop/">Workshop</a>
+    <a href="/#mission">Mission</a>
+  </nav>
+  <a class="key contribute" href="/contribute/"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3.8 13A5.9 5.9 0 0 1 12 4.5 5.9 5.9 0 0 1 20.2 13Z"/></svg> Contribute</a>
+</header>
 <main id="main">
-<section class="wrap hero"><div><div class="tag">Digital privacy field guide</div><h1>Safer sign-ins.<br><em>Find your way back.</em></h1><p>Learn to manage passwords, use passkeys and get back into your accounts after losing a phone. Free lessons with no account required.</p><div class="actions"><a class="button" href="#learn">Explore the guides <span aria-hidden="true">↓</span></a><a href="/workshop/">Teach a workshop ↗</a></div></div><img src="/shore.svg" alt="A sailboat follows a guiding star across the sea at sunset" width="540" height="475"></section>
-<section class="band" id="learn"><div class="wrap"><div class="tag">The essentials</div><h2>Where would you like to start?</h2><div class="cards"><a href="/passwords/"><div class="row"><span class="tile"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5zM12 15v2"/></svg></span><span class="tag">01</span></div><strong>Stop reusing passwords</strong><p>Give every account its own password, starting with the inbox that resets the rest.</p><b>Read guide →</b></a><a href="/passkeys/"><div class="row"><span class="tile"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12a6 6 0 1 0-3 3l2 2h3v3h4v-4zM8 8h.1"/></svg></span><span class="tag">02</span></div><strong>Set up a passkey</strong><p>Learn what a passkey protects and how to keep a second way into your account.</p><b>Read guide →</b></a><a href="/recovery/"><div class="row"><span class="tile"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 7v5q1 6 9 10 8-4 9-10V7zM8 12l3 3 5-6"/></svg></span><span class="tag">03</span></div><strong>Plan for a lost phone</strong><p>Check for recovery steps that depend on the very device you might lose.</p><b>Read guide →</b></a></div></div></section>
-<section id="mission" class="wrap mission"><div class="tag">Our mission</div><h2>Make account security easier to learn and teach.</h2><p>NostosKey is an open-source project for digital privacy, cybersecurity education and accessible password management. We write for people who manage their own accounts and for the friends, librarians and volunteers who help them.</p><p>Our guides work without an account or JavaScript. You can print them, teach from them and suggest changes. We use fictional scenarios so nobody has to show a password or a private screen.</p><h3>For people who build software</h3><p>Our <a href="https://github.com/NostosKey/NostosKey">experimental password management lab</a> explores how to keep personal logins separate from application secrets. It has no independent security audit. Use invented data only. Keep real credentials in a trusted, maintained manager.</p><a class="button" href="/contribute/">Join the contributor programme →</a></section></main>
-<footer class="wrap"><span>NostosKey · Open-source education</span><a href="/privacy/">Privacy</a><a href="https://github.com/NostosKey/NostosKey/blob/main/SECURITY.md">Report a security issue</a><a href="https://github.com/NostosKey/NostosKey">GitHub ↗</a></footer></body></html>
+<section class="hero wrap" aria-labelledby="title">
+  <div class="intro">
+    <h1 id="title">Could you sign in<br><em>without your phone?</em></h1>
+    <p>Your email asks for a code. The code goes to the phone you just lost. Find a second way in before you need it.</p>
+    <div class="actions">
+      <a class="button raised neu-convex" href="/recovery/">Plan for a lost phone <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      <a class="browse" href="#learn">All guides <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+    </div>
+  </div>
+  <div class="compass raised neu-convex">
+    <svg viewBox="0 0 400 400" aria-hidden="true" class="dial">
+      <circle cx="200" cy="200" r="185" fill="none" stroke="currentColor" stroke-dasharray="1 9" pathLength="1200" stroke-width="5"/>
+      <circle cx="200" cy="200" r="185" fill="none" stroke="currentColor" stroke-dasharray="2 98" pathLength="1200" stroke-width="11"/>
+      <path d="M200 6l6 15h-12Z" fill="#ed8544"/>
+    </svg>
+    <div class="sea well"><img src="/shore.svg" alt="A sailboat follows a guiding star across the sea at sunset" width="540" height="475"></div>
+  </div>
+</section>
+<section class="wrap guides" id="learn" aria-labelledby="guides">
+  <div class="section-title"><h2 id="guides">Field guides</h2><p>Free to read and print. No account needed.</p></div>
+  <div class="cards">
+    <a class="raised guide" href="/passwords/">
+      <span class="tile well"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V8a5 5 0 0 1 10 0v3 M5 11h14v10H5z M12 15v2"/></svg></span>
+      <h3>Passwords</h3>
+      <p>Give every account a different password, starting with your email.</p>
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+    </a>
+    <a class="raised guide" href="/passkeys/">
+      <span class="tile well"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12a6 6 0 1 0-3 3l2 2h3v3h4v-4zM8 8h.1"/></svg></span>
+      <h3>Passkeys</h3>
+      <p>Set up a passkey and check where it’s saved before you rely on it.</p>
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+    </a>
+    <a class="raised guide" href="/recovery/">
+      <span class="tile well"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 7v5q1 6 9 10 8-4 9-10V7zM8 12l3 3 5-6"/></svg></span>
+      <h3>Account recovery</h3>
+      <p>Find out which accounts depend on your phone and make a backup plan.</p>
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+    </a>
+  </div>
+</section>
+<section class="wrap workshop raised" aria-labelledby="teaching">
+  <div>
+    <div class="tag"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0 M12 6v6l4 2"/></svg> 15-minute workshop</div>
+    <h2 id="teaching">The missing phone</h2>
+    <p>Sam needs an email to unlock their password manager. The email password is inside it. Can your group find a way out?</p>
+    <p>Try it with two or more people, paper and a pen. All the accounts are fictional.</p>
+    <a class="button key" href="/workshop/">Get the printable workshop <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+  </div>
+  <div class="loop" aria-hidden="true">
+    <svg viewBox="0 0 340 190" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+      <path stroke-dasharray="5 7" d="M69 52Q166 -33 271 52M271 138Q174 223 69 138"/>
+      <path d="m254 51 18 2-5-17M86 139l-18-2 5 17"/>
+    </svg>
+    <span class="well"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h20v14H2zM2 5l10 8L22 5"/></svg></span><span class="well"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V8a5 5 0 0 1 10 0v3 M5 11h14v10H5z M12 15v2"/></svg></span>
+  </div>
+</section>
+<section id="mission" class="wrap mission" aria-labelledby="mission-title">
+  <div><div class="tag"><svg class="star" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 0l4 12 12 4-12 4-4 12-4-12-12-4 12-4Z"/></svg> Our mission</div>
+    <h2 id="mission-title">Make account security easier to learn <em>and teach.</em></h2>
+  </div>
+  <div>
+    <p>NostosKey is an open-source education project. We write for people managing their own accounts and for the friends, librarians and volunteers who help them.</p>
+    <p>You can read every guide without JavaScript, print a copy or teach from it. Nobody needs to share a password or show a private screen.</p>
+    <a class="text-link" href="/contribute/">Help improve the guides <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    <details><summary>About the experimental lab</summary>
+      <p>Our <a href="https://github.com/NostosKey/NostosKey">experimental password management lab</a> explores how to keep personal logins separate from application secrets. It has no independent security audit. Use invented data only. Keep real credentials in a trusted, maintained manager.</p>
+    </details>
+  </div>
+</section>
+</main>
+<footer class="wrap"><span>NostosKey · Open-source education</span><a href="/privacy/">Privacy</a><a href="https://github.com/NostosKey/NostosKey/blob/main/SECURITY.md">Report a security issue</a><a href="https://github.com/NostosKey/NostosKey">GitHub <span aria-hidden="true">↗</span></a></footer>
+</body></html>

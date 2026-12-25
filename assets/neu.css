@@ -1,0 +1,17 @@
+.neu{--neu-surface:#e6ebf0;--neu-radius:16px;--neu-light-angle:315deg;--neu-distance:12px;--neu-blur:24px;--neu-shade:.10;--neu-face:.03;--scale:1;background:var(--neu-surface)}
+.neu :is(.raised,.well,.key,.neu-convex,.neu-concave){
+ --x:calc(-1 * sin(var(--neu-light-angle)) * var(--neu-distance) * var(--scale));
+ --y:calc(cos(var(--neu-light-angle)) * var(--neu-distance) * var(--scale));
+ --b:calc(var(--neu-blur) * var(--scale));
+ --lo:color-mix(in srgb,var(--neu-surface),black calc(var(--neu-shade)*100%));
+ --hi:color-mix(in srgb,var(--neu-surface),white var(--shine,88%));
+ --pair:var(--x) var(--y) var(--b) var(--lo),calc(-1 * var(--x)) calc(-1 * var(--y)) var(--b) var(--hi);
+ --in:inset var(--x) var(--y) var(--b) var(--lo),inset calc(-1 * var(--x)) calc(-1 * var(--y)) var(--b) var(--hi);
+ background-color:var(--neu-surface);border-radius:var(--neu-radius)}
+.neu :is(.raised,.key){box-shadow:var(--pair)}
+.neu .key{--scale:.45;transition:box-shadow .25s ease-out}
+.neu :is(.well,.key:active,.key[aria-pressed=true]){box-shadow:var(--in);transition-duration:.1s}
+.neu :is(.neu-convex,.neu-concave){--f:calc(var(--neu-face)*100%);background-image:linear-gradient(var(--angle,var(--neu-light-angle)),color-mix(in srgb,var(--neu-surface),white var(--f)),color-mix(in srgb,var(--neu-surface),black var(--f)))}
+.neu .neu-concave{--angle:calc(var(--neu-light-angle) + 180deg)}
+.neu :focus-visible{outline:3px solid var(--focus,#006b76);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.neu .key{transition:none}}
